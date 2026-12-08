@@ -224,7 +224,7 @@ class LogisticRegressionAttacker(TrainedAttacker):
 
   def train_model(self, input_features, is_training_labels, sample_weight=None):
     with self.ctx_mgr:
-      lr = linear_model.LogisticRegression(solver='lbfgs', n_jobs=self.n_jobs)
+      lr = linear_model.LogisticRegression(solver='lbfgs')
       param_grid = {
           'C': np.logspace(-4, 2, 10),
       }
