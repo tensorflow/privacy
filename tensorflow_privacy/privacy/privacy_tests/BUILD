@@ -20,12 +20,14 @@ py_test(
     name = "utils_test",
     timeout = "long",
     srcs = ["utils_test.py"],
+    type_checking = False,
     deps = [":utils"],
 )
 
 py_test(
     name = "epsilon_lower_bound_test",
     srcs = ["epsilon_lower_bound_test.py"],
+    type_checking = False,
     deps = [":epsilon_lower_bound"],
 )
 

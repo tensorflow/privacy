@@ -29,6 +29,7 @@ py_test(
     size = "large",
     srcs = ["multinomial_logistic_test.py"],
     local = True,
+    type_checking = False,
     deps = [
         ":datasets",
         ":multinomial_logistic",
@@ -47,6 +48,7 @@ py_test(
     size = "small",
     srcs = ["datasets_test.py"],
     tags = ["requires-net:external"],
+    type_checking = False,
     deps = [":datasets"],
 )
 
@@ -62,6 +64,7 @@ py_test(
     size = "medium",
     srcs = ["single_layer_softmax_test.py"],
     shard_count = 4,
+    type_checking = False,
     deps = [
         ":datasets",
         ":single_layer_softmax",

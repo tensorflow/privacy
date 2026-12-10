@@ -17,5 +17,6 @@ py_library(
 py_test(
     name = "embedding_test",
     srcs = ["embedding_test.py"],
+    type_checking = False,
     deps = [":embedding"],
 )

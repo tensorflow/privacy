@@ -34,6 +34,7 @@ py_test(
     name = "dp_keras_model_test",
     srcs = ["dp_keras_model_test.py"],
     shard_count = 16,
+    type_checking = False,
     deps = [
         "//tensorflow_privacy/privacy/fast_gradient_clipping:layer_registry",
         "//tensorflow_privacy/privacy/keras_models:dp_keras_model",
@@ -47,6 +48,7 @@ py_test(
     tags = [
         "manual",
     ],
+    type_checking = False,
     deps = [
         ":dp_keras_model",
         "//tensorflow_privacy/privacy/fast_gradient_clipping:layer_registry",

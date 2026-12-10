@@ -43,6 +43,7 @@ py_test(
     name = "head_test",
     timeout = "long",
     srcs = ["head_test.py"],
+    type_checking = False,
     deps = [
         ":head",
         "//tensorflow_privacy/privacy/estimators:test_utils",
@@ -54,6 +55,7 @@ py_test(
     name = "dnn_test",
     timeout = "long",
     srcs = ["dnn_test.py"],
+    type_checking = False,
     deps = [
         ":dnn",
         "//tensorflow_privacy/privacy/estimators:test_utils",
@@ -65,6 +67,7 @@ py_test(
     name = "linear_test",
     timeout = "long",
     srcs = ["linear_test.py"],
+    type_checking = False,
     deps = [
         ":linear",
         "//tensorflow_privacy/privacy/estimators:test_utils",

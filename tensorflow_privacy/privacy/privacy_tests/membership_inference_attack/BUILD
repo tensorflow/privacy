@@ -24,6 +24,7 @@ py_test(
     name = "membership_inference_attack_test",
     timeout = "long",
     srcs = ["membership_inference_attack_test.py"],
+    type_checking = False,
     deps = [
         ":membership_inference_attack",
         "//tensorflow_privacy/privacy/privacy_tests:epsilon_lower_bound",
@@ -34,6 +35,7 @@ py_test(
     name = "data_structures_test",
     timeout = "long",
     srcs = ["data_structures_test.py"],
+    type_checking = False,
     deps = [
         ":membership_inference_attack",
         "//tensorflow_privacy/privacy/privacy_tests:epsilon_lower_bound",
@@ -44,6 +46,7 @@ py_test(
 py_test(
     name = "dataset_slicing_test",
     srcs = ["dataset_slicing_test.py"],
+    type_checking = False,
     deps = [":membership_inference_attack"],
 )
 
@@ -51,6 +54,7 @@ py_test(
     name = "models_test",
     timeout = "long",
     srcs = ["models_test.py"],
+    type_checking = False,
     deps = [":membership_inference_attack"],
 )
 
@@ -58,6 +62,7 @@ py_test(
     name = "privacy_report_test",
     timeout = "long",
     srcs = ["privacy_report_test.py"],
+    type_checking = False,
     deps = [
         ":membership_inference_attack",
         ":privacy_report",
@@ -100,6 +105,7 @@ py_library(
 py_test(
     name = "tf_estimator_evaluation_test",
     srcs = ["tf_estimator_evaluation_test.py"],
+    type_checking = False,
     deps = [
         ":membership_inference_attack",
         ":tf_estimator_evaluation",
@@ -141,6 +147,7 @@ py_library(
 py_test(
     name = "seq2seq_mia_test",
     srcs = ["seq2seq_mia_test.py"],
+    type_checking = False,
     deps = [":membership_inference_attack"],
 )
 
@@ -157,6 +164,7 @@ py_binary(
 py_test(
     name = "keras_evaluation_test",
     srcs = ["keras_evaluation_test.py"],
+    type_checking = False,
     deps = [
         ":keras_evaluation",
         ":membership_inference_attack",
@@ -176,6 +184,7 @@ py_test(
     name = "advanced_mia_test",
     timeout = "long",
     srcs = ["advanced_mia_test.py"],
+    type_checking = False,
     deps = [":advanced_mia"],
 )
 

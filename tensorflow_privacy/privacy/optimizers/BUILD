@@ -87,6 +87,7 @@ py_library(
 py_test(
     name = "clip_and_aggregate_gradients_test",
     srcs = ["clip_and_aggregate_gradients_test.py"],
+    type_checking = False,
     deps = [":clip_and_aggregate_gradients"],
 )
 
@@ -94,6 +95,7 @@ py_test(
     name = "dp_optimizer_test",
     timeout = "long",
     srcs = ["dp_optimizer_test.py"],
+    type_checking = False,
     deps = [
         ":dp_optimizer",
         "//tensorflow_privacy/privacy/dp_query:gaussian_query",
@@ -104,6 +106,7 @@ py_test(
     name = "dp_optimizer_keras_sparse_test",
     timeout = "long",
     srcs = ["dp_optimizer_keras_sparse_test.py"],
+    type_checking = False,
     deps = [":dp_optimizer_keras_sparse"],
 )
 
@@ -114,6 +117,7 @@ py_test(
     tags = [
         "manual",
     ],
+    type_checking = False,
     deps = [":dp_optimizer_keras_sparse"],
 )
 
@@ -121,6 +125,7 @@ py_test(
     name = "dp_optimizer_vectorized_test",
     timeout = "long",
     srcs = ["dp_optimizer_vectorized_test.py"],
+    type_checking = False,
     deps = [":dp_optimizer_vectorized"],
 )
 
@@ -128,6 +133,7 @@ py_test(
     name = "dp_optimizer_eager_test",
     timeout = "long",
     srcs = ["dp_optimizer_eager_test.py"],
+    type_checking = False,
     deps = [
         ":dp_optimizer",
         "//tensorflow_privacy/privacy/dp_query:gaussian_query",
@@ -138,6 +144,7 @@ py_test(
     name = "dp_optimizer_keras_test",
     timeout = "long",
     srcs = ["dp_optimizer_keras_test.py"],
+    type_checking = False,
     deps = [
         ":dp_optimizer_keras",
         ":dp_optimizer_keras_vectorized",

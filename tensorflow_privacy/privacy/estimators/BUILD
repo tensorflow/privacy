@@ -30,6 +30,7 @@ py_library(
     srcs = [
         "binary_class_head.py",
     ],
+    type_checking = False,
 )
 
 py_library(
@@ -37,6 +38,7 @@ py_library(
     srcs = [
         "multi_class_head.py",
     ],
+    type_checking = False,
 )
 
 py_library(
@@ -44,6 +46,7 @@ py_library(
     srcs = [
         "multi_label_head.py",
     ],
+    type_checking = False,
 )
 
 py_library(
@@ -67,6 +70,7 @@ py_test(
     name = "binary_class_head_test",
     timeout = "long",
     srcs = ["binary_class_head_test.py"],
+    type_checking = False,
     deps = [
         ":binary_class_head",
         ":test_utils",
@@ -78,6 +82,7 @@ py_test(
     name = "multi_class_head_test",
     timeout = "long",
     srcs = ["multi_class_head_test.py"],
+    type_checking = False,
     deps = [
         ":multi_class_head",
         ":test_utils",
@@ -89,6 +94,7 @@ py_test(
     name = "multi_label_head_test",
     timeout = "long",
     srcs = ["multi_label_head_test.py"],
+    type_checking = False,
     deps = [
         ":multi_label_head",
         ":test_utils",
@@ -100,6 +106,7 @@ py_test(
     name = "dnn_test",
     timeout = "long",
     srcs = ["dnn_test.py"],
+    type_checking = False,
     deps = [
         ":dnn",
         ":test_utils",

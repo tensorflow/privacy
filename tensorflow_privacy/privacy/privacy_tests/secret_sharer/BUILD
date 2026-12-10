@@ -22,6 +22,7 @@ py_library(
 py_test(
     name = "exposures_test",
     srcs = ["exposures_test.py"],
+    type_checking = False,
     deps = [":exposures"],
 )
 
@@ -34,5 +35,6 @@ py_library(
 py_test(
     name = "generate_secrets_test",
     srcs = ["generate_secrets_test.py"],
+    type_checking = False,
     deps = [":generate_secrets"],
 )

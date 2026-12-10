@@ -23,6 +23,7 @@ py_test(
     name = "einsum_utils_test",
     srcs = ["einsum_utils_test.py"],
     shard_count = 4,
+    type_checking = False,
     deps = [":einsum_utils"],
 )
 
@@ -45,6 +46,7 @@ py_test(
         "TESTBRIDGE_TEST_ONLY": "GradNormTest.",
     },
     shard_count = 12,
+    type_checking = False,
     deps = [
         ":dense",
         ":einsum_dense",
@@ -73,6 +75,7 @@ py_test(
         "TESTBRIDGE_TEST_ONLY": "GradNormTest.",
     },
     shard_count = 12,
+    type_checking = False,
     deps = [
         ":dense",
         "//tensorflow_privacy/privacy/fast_gradient_clipping:common_test_utils",
@@ -97,6 +100,7 @@ py_test(
         "TESTBRIDGE_TEST_ONLY": "GradNormTest.",
     },
     shard_count = 12,
+    type_checking = False,
     deps = [
         ":dense",
         ":embedding",
@@ -123,6 +127,7 @@ py_test(
         "TESTBRIDGE_TEST_ONLY": "GradNormTest.",
     },
     shard_count = 6,
+    type_checking = False,
     deps = [
         ":dense",
         ":nlp_on_device_embedding",
@@ -149,6 +154,7 @@ py_test(
         "TESTBRIDGE_TEST_ONLY": "GradNormTest.",
     },
     shard_count = 6,
+    type_checking = False,
     deps = [
         ":dense",
         ":nlp_position_embedding",
@@ -175,6 +181,7 @@ py_test(
         "TESTBRIDGE_TEST_ONLY": "GradNormTest.",
     },
     shard_count = 8,
+    type_checking = False,
     deps = [
         ":dense",
         ":layer_normalization",
@@ -202,6 +209,7 @@ py_test(
         "TESTBRIDGE_TEST_ONLY": "GradNormTest.",
     },
     shard_count = 8,
+    type_checking = False,
     deps = [
         ":dense",
         ":multi_head_attention",

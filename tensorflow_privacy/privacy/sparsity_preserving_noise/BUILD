@@ -20,6 +20,7 @@ py_library(
 py_test(
     name = "sparse_noise_utils_test",
     srcs = ["sparse_noise_utils_test.py"],
+    type_checking = False,
     deps = [
         ":sparse_noise_utils",
         "//tensorflow_privacy/privacy/fast_gradient_clipping:gradient_clipping_utils",

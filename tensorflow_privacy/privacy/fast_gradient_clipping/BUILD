@@ -22,6 +22,7 @@ py_library(
 py_test(
     name = "bert_encoder_utils_test",
     srcs = ["bert_encoder_utils_test.py"],
+    type_checking = False,
     deps = [":bert_encoder_utils"],
 )
 
@@ -60,6 +61,7 @@ py_test(
     name = "gradient_clipping_utils_test",
     srcs = ["gradient_clipping_utils_test.py"],
     shard_count = 8,
+    type_checking = False,
     deps = [
         ":gradient_clipping_utils",
         ":layer_registry",
@@ -101,6 +103,7 @@ py_test(
     name = "clip_grads_test",
     srcs = ["clip_grads_test.py"],
     shard_count = 8,
+    type_checking = False,
     deps = [
         ":clip_grads",
         ":common_test_utils",
@@ -113,5 +116,6 @@ py_test(
 py_test(
     name = "noise_utils_test",
     srcs = ["noise_utils_test.py"],
+    type_checking = False,
     deps = [":noise_utils"],
 )
