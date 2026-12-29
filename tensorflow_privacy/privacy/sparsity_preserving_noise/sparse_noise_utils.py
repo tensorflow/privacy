@@ -355,7 +355,7 @@ def extract_varname_to_contribution_counts_fns(
         ) & set(varname_to_contribution_counts_fns.keys())
         if duplicate_varnames:
           raise ValueError(
-              'Duplicate varnames: {duplicate_varnames} found in contribution'
+              f'Duplicate varnames: {duplicate_varnames} found in contribution'
               ' counts functions.'
           )
         varname_to_contribution_counts_fns.update(
